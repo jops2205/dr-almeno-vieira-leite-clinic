@@ -1,8 +1,8 @@
 export const homeHealthcare = [
+	"Colheitas para Análises Clínicas",
+	"Psicomotricidade",
+	"Exames Médicos",
+	"Serviços de Enfermagem",
 	"Medicina Geral e Familiar",
 	"Medicina Dentária",
-	"Serviços de Enfermagem",
-	"Psicomotricidade",
-	"Colheitas para Análises Clínicas",
-	"Exames Médicos",
 ] as const;

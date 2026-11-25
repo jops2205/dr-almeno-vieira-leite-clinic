@@ -24,7 +24,7 @@ function ClinicalLaboratory() {
 			</section>
 			<ServiceAndAgreementsSection />
 			<section className="flex justify-center px-6 pt-6 pb-12 sm:px-12 lg:pt-0 lg:pb-24 xl:pt-12">
-				<div className="flex flex-col gap-12 sm:max-w-[667.16px] xl:max-w-[1339.16px] xl:flex-row xl:gap-24">
+				<div className="flex flex-col gap-12 sm:max-w-[667.16px] xl:max-w-7xl xl:flex-row xl:gap-24">
 					<div className="text-balance rounded-2xl bg-primary p-6 text-white xl:w-full xl:max-w-xl">
 						<FaClock className="size-6 sm:size-9" />
 						<p className="mt-6 text-white/75 text-xs uppercase tracking-widest sm:text-sm">

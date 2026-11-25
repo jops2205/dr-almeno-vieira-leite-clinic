@@ -1,39 +1,40 @@
 export const medicalSpecialties = [
 	"Cardiologia",
-	"Cirurgia Vascular",
-	"Dermatologia",
-	"Endocrinologia",
-	"Ginecologia",
-	"Medicina Geral e Familiar",
-	"Medicina Interna",
-	"Nefrologia",
-	"Neurologia",
 	"Obstetrícia",
+	"Cirurgia Vascular",
 	"Oftalmologia",
+	"Dermatologia",
 	"Ortopedia",
+	"Endocrinologia",
 	"Otorrinolaringologia",
+	"Ginecologia",
 	"Pediatria",
+	"Medicina Geral e Familiar",
 	"Pneumologia",
+	"Medicina Interna",
 	"Psiquiatria",
+	"Nefrologia",
 	"Urologia",
+	"Neurologia",
 ] as const;
 
 export const healthSpecialties = [
 	"Nutrição",
-	"Osteopatia",
-	"Podologia",
 	"Psicologia",
+	"Osteopatia",
 	"Psicomotricidade",
+	"Podologia",
 	"Terapia da Fala",
 ] as const;
 
 export const dentistrySpecialty = ["Medicina Dentária Geral"] as const;
 
 export const dentistrySpecialties = [
-	"Endodontia",
-	"Implantologia",
+	"ATM",
 	"Odontopediatria",
+	"Cirurgia Oral",
 	"Ortodontia",
+	"Endodontia",
 	"Periodontologia",
 ] as const;
 

@@ -4,8 +4,8 @@ import { laboratoryAgreements } from "#/consts/clinical-laboratory";
 export function ServiceAndAgreementsSection() {
 	return (
 		<section className="flex justify-center px-6 pt-12 pb-6 sm:px-12 lg:pt-24 lg:pb-12">
-			<div className="flex flex-col gap-12 xl:flex-row xl:gap-24">
-				<div className="max-w-xl space-y-3">
+			<div className="flex w-full flex-col gap-12 sm:max-w-[667.16px] xl:max-w-7xl xl:flex-row xl:justify-between xl:gap-24">
+				<div className="max-w-2xl space-y-3">
 					<h3 className="font-semibold text-primary text-xs uppercase tracking-widest sm:text-sm">
 						O serviço
 					</h3>
@@ -13,11 +13,11 @@ export function ServiceAndAgreementsSection() {
 						Tudo o que precisa, mais perto de si
 					</h2>
 					<div className="space-y-1.5">
-						<p className="text-balance text-sm text-stone-500 sm:text-base">
+						<p className="text-justify text-sm text-stone-500 sm:text-base lg:text-lg">
 							A nossa equipa assegura um serviço de análises clínicas simples,
 							cuidado e acessível, em parceria com o Grupo UNILABS.
 						</p>
-						<p className="text-balance text-sm text-stone-500 sm:text-base">
+						<p className="text-justify text-sm text-stone-500 sm:text-base lg:text-lg">
 							Para maior comodidade, pode também optar pela colheita ao
 							domicílio, mediante marcação prévia.
 						</p>
@@ -27,9 +27,6 @@ export function ServiceAndAgreementsSection() {
 					<h3 className="text-balance font-semibold text-primary text-xs uppercase tracking-widest sm:text-sm">
 						Acordos e convenções
 					</h3>
-					<h2 className="mt-3 text-balance font-semibold text-3xl sm:text-4xl">
-						Cuidados acessíveis
-					</h2>
 					<div className="mt-6 flex flex-col gap-2">
 						{laboratoryAgreements.map((agreement) => (
 							<div key={agreement} className="flex items-start gap-2">

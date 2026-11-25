@@ -22,14 +22,14 @@ function Home() {
 		<>
 			<section className="flex h-120 flex-col justify-center gap-12 bg-stone-950 px-6 py-12 sm:px-12 lg:px-24 xl:px-42 2xl:px-64">
 				<h1 className="max-w-xl text-balance font-semibold text-3xl text-white sm:text-4xl">
-					Vários serviços, um só compromisso: a sua saúde!
+					Vários serviços, um só compromisso: a sua Saúde!
 				</h1>
 				<Link to="/appointments" className="w-fit outline-none">
 					<Button>Marcar Consulta</Button>
 				</Link>
 			</section>
 			<section className="flex justify-center px-6 py-12 sm:px-12 lg:py-24">
-				<div className="flex flex-col gap-12 xl:flex-row xl:gap-24">
+				<div className="flex max-w-xl flex-col gap-12 xl:w-full xl:max-w-7xl xl:flex-row xl:gap-24">
 					<div className="space-y-6">
 						<div className="max-w-xl space-y-3">
 							<h3 className="font-semibold text-primary text-xs uppercase tracking-widest sm:text-sm">
@@ -38,7 +38,7 @@ function Home() {
 							<h2 className="text-balance font-semibold text-3xl sm:text-4xl">
 								Um cuidado especializado de proximidade
 							</h2>
-							<p className="text-balance text-sm text-stone-500 sm:text-base">
+							<p className="text-justify text-sm text-stone-500 sm:text-base lg:text-lg">
 								Na Clínica Dr. Almeno Vieira Leite, a qualidade dos cuidados de
 								saúde é a nossa prioridade. Aliamos a experiência e a
 								especialização clínica a uma abordagem humana, próxima e atenta

@@ -1,10 +1,9 @@
 import { FaDownload, FaEnvelope, FaMapPin } from "react-icons/fa6";
 
 export const laboratoryAgreements = [
-	"SNS, mediante apresentação de requisição P1 prescrita pelo médico de família",
-	"ADSE",
-	"Seguros de Saúde",
+	"SNS - P1",
 	"Subsistemas de Saúde",
+	"Seguros/Planos de Saúde",
 ];
 
 export const laboratoryResults = [

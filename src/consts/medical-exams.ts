@@ -1,8 +1,8 @@
 export const medicalExams = [
 	"Audiograma",
-	"Eletrocardiograma",
-	"Espirometria",
 	"Oximetria Noturna",
+	"Eletrocardiograma",
 	"Polissonografia",
+	"Espirometria",
 	"Testes Psicotécnicos",
 ] as const;

@@ -201,13 +201,13 @@ export const medicalStaff: ReadonlyArray<Doctor> = [
 		src: joanaNogueira,
 	},
 	{
-		name: "Dra. Ana Rita Fernandes",
-		specialties: ["Endodontia"],
+		name: "Dra. Ana Raquel Liz Almeida",
+		specialties: ["Medicina Dentária Geral", "Ortodontia"],
 		category: "dentistry",
 	},
 	{
-		name: "Dra. Abílio Pinha de Almeida",
-		specialties: ["Implantologia", "Periodontologia"],
+		name: "Dra. Ana Rita Fernandes",
+		specialties: ["Endodontia"],
 		category: "dentistry",
 	},
 	{
@@ -216,8 +216,8 @@ export const medicalStaff: ReadonlyArray<Doctor> = [
 		category: "dentistry",
 	},
 	{
-		name: "Dra. Ana Raquel Liz Almeida",
-		specialties: ["Medicina Dentária Geral", "Ortodontia"],
+		name: "Dra. Abílio Pinha de Almeida",
+		specialties: ["ATM", "Cirurgia Oral", "Periodontologia"],
 		category: "dentistry",
 	},
 ];

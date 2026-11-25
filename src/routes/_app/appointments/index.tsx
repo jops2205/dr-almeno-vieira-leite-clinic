@@ -21,7 +21,7 @@ function Appointments() {
 				</h1>
 			</section>
 			<section className="flex justify-center px-6 py-12 sm:px-12 lg:py-24">
-				<div className="flex max-w-xl flex-col gap-6 xl:w-full xl:max-w-293 xl:flex-row xl:gap-12">
+				<div className="flex max-w-xl flex-col gap-6 xl:w-full xl:max-w-7xl xl:flex-row xl:gap-12">
 					<div className="max-w-xl space-y-3 text-balance">
 						<h3 className="font-semibold text-primary text-xs uppercase tracking-widest sm:text-sm">
 							Agendamento
@@ -29,7 +29,7 @@ function Appointments() {
 						<h2 className="font-semibold text-3xl sm:text-4xl">
 							Vamos encontrar o cuidado certo para si.
 						</h2>
-						<p className="text-stone-500">
+						<p className="max-w-2xl text-sm text-stone-500 sm:text-base lg:text-lg">
 							Preencha o formulário e indique a especialidade que procura. Este
 							pedido não substitui uma confirmação da clínica.
 						</p>

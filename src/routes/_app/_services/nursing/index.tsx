@@ -23,7 +23,7 @@ function Nursing() {
 				</h1>
 			</section>
 			<section className="flex justify-center px-6 py-12 sm:px-12 lg:py-24">
-				<div className="flex flex-col gap-12 xl:flex-row xl:gap-24">
+				<div className="flex flex-col gap-12 xl:w-full xl:max-w-7xl xl:flex-row xl:gap-24">
 					<div className="max-w-xl space-y-3">
 						<h3 className="font-semibold text-primary text-xs uppercase tracking-widest sm:text-sm">
 							Cuidados de enfermagem
@@ -31,17 +31,17 @@ function Nursing() {
 						<h2 className="text-balance font-semibold text-3xl sm:text-4xl">
 							Cuidados de enfermagem com proximidade e dedicação
 						</h2>
-						<p className="text-balance text-sm text-stone-500 sm:text-base">
+						<p className="text-justify text-sm text-stone-500 sm:text-base lg:text-lg">
 							Prestamos cuidados de enfermagem personalizados, com
 							acompanhamento próximo e atenção às necessidades de cada pessoa,
 							promovendo o seu conforto, bem-estar e recuperação.
 						</p>
 					</div>
-					<div className="h-fit max-w-xl space-y-3 rounded-2xl border border-stone-200 bg-white p-6">
+					<div className="h-fit flex-1 space-y-3 rounded-2xl border border-stone-200 bg-white p-6">
 						<h3 className="text-balance font-medium sm:text-lg">
-							Os nossos cuidados
+							Os nossos cuidados:
 						</h3>
-						<div className="grid xs:grid-cols-2 gap-x-6 gap-y-2">
+						<div className="grid xs:grid-cols-2 gap-x-6 gap-y-3">
 							{nursing.map((nursing) => (
 								<div key={nursing} className="flex items-start gap-2">
 									<div className="w-fit rounded-full bg-primary p-1 text-white">
@@ -57,12 +57,12 @@ function Nursing() {
 				</div>
 			</section>
 			<section className="flex justify-center bg-primary px-6 py-12 sm:px-12 lg:py-24">
-				<div className="flex w-full max-w-xl flex-col gap-12 xl:max-w-312 xl:flex-row xl:items-end xl:justify-between">
+				<div className="flex w-full max-w-xl flex-col gap-12 xl:max-w-7xl xl:flex-row xl:items-end xl:justify-between">
 					<div className="space-y-3 text-white">
 						<h3 className="font-semibold text-xs uppercase tracking-widest sm:text-sm">
 							Estamos aqui para si
 						</h3>
-						<h2 className="text-balance font-semibold text-3xl sm:text-4xl">
+						<h2 className="max-w-245.5 text-balance font-semibold text-3xl sm:text-4xl">
 							Cuide da sua saúde com o acompanhamento de profissionais de
 							enfermagem
 						</h2>

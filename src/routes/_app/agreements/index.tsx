@@ -21,23 +21,23 @@ function Agreements() {
 				</h1>
 			</section>
 			<section className="flex justify-center px-6 py-12 sm:px-12 lg:py-24">
-				<div className="flex max-w-xl flex-col gap-12 xl:w-full xl:max-w-293">
-					<div className="max-w-xl space-y-3 text-balance">
+				<div className="flex max-w-xl flex-col gap-12 xl:w-full xl:max-w-7xl">
+					<div className="max-w-3xl space-y-3 text-justify">
 						<h3 className="font-semibold text-primary text-xs uppercase tracking-widest sm:text-sm">
 							Parceiros de saúde
 						</h3>
 						<h2 className="font-semibold text-3xl sm:text-4xl">
 							Convenções disponíveis
 						</h2>
-						<div className="space-y-1.5 text-sm text-stone-500 sm:text-base">
+						<div className="space-y-1.5 text-sm text-stone-500 sm:text-base lg:text-lg">
 							<p>
 								A Clínica Dr. Almeno Vieira Leite tem acordos, convenções e
 								condições especiais para os beneficiários dos principais
 								seguros, subsistemas de saúde e outras entidades.
 							</p>
 							<p>
-								Algumas consultas e atos médicos poderão não estar abrangidos,
-								pelo que, em casa de dúvida, contacte-nos.
+								Algumas consultas e atos médicos poderão não estar abrangidos.
+								Em caso de dúvida, contacte-nos para mais informações.
 							</p>
 						</div>
 					</div>

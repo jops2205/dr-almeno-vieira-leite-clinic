@@ -85,7 +85,7 @@ export function Footer() {
 									</span>
 								</div>
 								<div className="flex items-start gap-1.5">
-									<FaClock className="min-h-4 min-w-4 text-primary" />
+									<div className="min-h-4 min-w-4" />
 									<span className="-mt-0.5 text-sm text-stone-500">
 										Sábado - 08:00 às 13:00
 									</span>
@@ -107,15 +107,21 @@ export function Footer() {
 								<h3 className="mb-1.5 font-medium">Contactos</h3>
 								<div className="mb-1 flex items-start gap-1.5">
 									<FaPhone className="min-h-4 min-w-4 text-primary" />
-									<span className="-mt-0.5 text-sm text-stone-500">
-										+351 927 500 389
-									</span>
+									<div className="-mt-0.5 flex flex-col gap-0.5 text-stone-500">
+										<span className="text-sm">927 500 389</span>
+										<span className="text-[10px]">
+											*Chamada rede móvel nacional
+										</span>
+									</div>
 								</div>
 								<div className="mb-1 flex items-start gap-1.5">
-									<FaPhone className="min-h-4 min-w-4 text-primary" />
-									<span className="-mt-0.5 text-sm text-stone-500">
-										+351 253 648 685
-									</span>
+									<div className="min-h-4 min-w-4" />
+									<div className="-mt-0.5 flex flex-col gap-0.5 text-stone-500">
+										<span className="text-sm">253 648 685</span>
+										<span className="text-[10px]">
+											*Chamada rede fixa nacional
+										</span>
+									</div>
 								</div>
 								<div className="flex items-center gap-1.5">
 									<FaEnvelope className="min-h-4 min-w-4 text-primary" />

@@ -91,7 +91,7 @@ function MedicalStaff() {
 						<h2 className="font-semibold text-3xl sm:text-4xl">
 							Encontre o seu especialista
 						</h2>
-						<p className="text-sm text-stone-500 sm:text-base">
+						<p className="text-sm text-stone-500 sm:text-base lg:text-lg">
 							Pesquise por nome ou filtre por especialidade para descobrir os
 							profissionais que podem acompanhar o seu próximo passo.
 						</p>
