@@ -39,7 +39,7 @@ function Nursing() {
 					</div>
 					<div className="h-fit flex-1 space-y-3 rounded-2xl border border-stone-200 bg-white p-6">
 						<h3 className="text-balance font-medium sm:text-lg">
-							Os nossos cuidados:
+							Técnicas de Enfermagem:
 						</h3>
 						<div className="grid xs:grid-cols-2 gap-x-6 gap-y-3">
 							{nursing.map((nursing) => (

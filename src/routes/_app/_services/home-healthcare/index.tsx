@@ -38,7 +38,9 @@ function HomeHealthcare() {
 						</p>
 					</div>
 					<div className="h-fit flex-1 space-y-3 rounded-2xl border border-stone-200 bg-white p-6">
-						<h3 className="text-balance font-medium sm:text-lg">Serviços:</h3>
+						<h3 className="text-balance font-medium sm:text-lg">
+							Serviços ao Domicílio:
+						</h3>
 						<div className="grid xs:grid-cols-2 gap-x-6 gap-y-3">
 							{homeHealthcare.map((healthcare) => (
 								<div key={healthcare} className="flex items-start gap-2">

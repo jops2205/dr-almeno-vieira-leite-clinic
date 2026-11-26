@@ -1,8 +1,12 @@
 export const nursing = [
 	"Administração de Injetáveis",
-	"Tratamento de Feridas",
+	"Medição de Sinais Vitais",
 	"Algaliação",
-	"Entubação Nasogástrica",
-	"Avaliação de Parâmetros Vitais",
-	"Atuação em Situações de Urgência",
+	"Realização de Testes",
+	"Aplicação de Clister de Limpeza",
+	"Soroterapia",
+	"Aspiração de Secreções",
+	"Tratamento de Feridas (Pensos)",
+	"Extração de Pontos",
+	"Outros",
 ] as const;
