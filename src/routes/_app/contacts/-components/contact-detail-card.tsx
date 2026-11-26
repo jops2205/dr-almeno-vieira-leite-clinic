@@ -19,7 +19,7 @@ export function ContactDetailCard({
 			</div>
 			<div className="mt-4 space-y-1 sm:space-y-2">
 				{details.map((detail, i) => (
-					<p key={i} className="text-sm text-stone-500">
+					<p key={i} className="text-sm text-stone-500 lg:text-base">
 						{detail}
 					</p>
 				))}
