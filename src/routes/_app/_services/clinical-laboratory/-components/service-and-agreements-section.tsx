@@ -30,8 +30,8 @@ export function ServiceAndAgreementsSection() {
 					<div className="mt-6 flex flex-col gap-2">
 						{laboratoryAgreements.map((agreement) => (
 							<div key={agreement} className="flex items-start gap-2">
-								<div className="w-fit rounded-full bg-primary p-1 text-white">
-									<FaCheck className="size-2 sm:size-2.5" />
+								<div className="w-fit rounded-full p-1 text-primary">
+									<FaCheck className="size-3 sm:size-3.5" />
 								</div>
 								<span className="-mt-0.5 text-balance text-sm text-stone-500 sm:-mt-0.75 sm:text-base">
 									{agreement}

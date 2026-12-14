@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { FaCheck } from "react-icons/fa6";
+import bannerImage from "#/assets/banners/medical-specialties.jpg";
 import { Button } from "#/components/button";
 import { medicalSpecialties } from "#/consts/specialties";
 
@@ -17,8 +18,11 @@ export const Route = createFileRoute("/_app/_services/medical-specialties/")({
 function MedicalSpecialties() {
 	return (
 		<>
-			<section className="flex h-80 items-center justify-center bg-stone-950 p-6">
-				<h1 className="text-center font-semibold text-3xl text-white sm:text-4xl">
+			<section
+				className="relative flex h-120 items-center justify-center bg-center bg-cover p-6"
+				style={{ backgroundImage: `url(${bannerImage})` }}>
+				<div className="absolute inset-0 bg-black/50" />
+				<h1 className="relative z-10 text-center font-semibold text-3xl text-white sm:text-4xl">
 					Especialidades Médicas
 				</h1>
 			</section>
@@ -32,19 +36,19 @@ function MedicalSpecialties() {
 							Cuidados médicos próximos, personalizados e especializados
 						</h2>
 						<p className="text-balance text-sm text-stone-500 sm:text-base lg:text-lg">
-							Conte com uma equipa clínica experiente, dedicada a avaliar,
+							Conte com uma equipa clínica experiente e dedicada para a avaliar,
 							acompanhar e cuidar da sua saúde em todas as fases da vida.
 						</p>
 					</div>
-					<div className="h-fit flex-1 space-y-3 rounded-2xl border border-stone-200 bg-white p-6">
+					<div className="h-fit flex-1 space-y-5 rounded-2xl border border-stone-200 bg-white p-6">
 						<h3 className="text-balance font-medium sm:text-lg">
 							Especialidades Médicas:
 						</h3>
 						<div className="grid xs:grid-cols-2 gap-x-6 gap-y-3">
 							{medicalSpecialties.map((specialty) => (
 								<div key={specialty} className="flex items-start gap-2">
-									<div className="w-fit rounded-full bg-primary p-1 text-white">
-										<FaCheck className="size-2 sm:size-2.5" />
+									<div className="w-fit rounded-full p-1 text-primary">
+										<FaCheck className="size-3 sm:size-3.5" />
 									</div>
 									<span className="-mt-0.5 text-balance text-sm text-stone-500 sm:-mt-0.75 sm:text-base">
 										{specialty}

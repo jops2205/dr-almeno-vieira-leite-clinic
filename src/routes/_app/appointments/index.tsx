@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import bannerImage from "#/assets/banners/appointments.jpg";
 import { AppointmentForm } from "./-components/appointment-form";
 
 export const Route = createFileRoute("/_app/appointments/")({
@@ -15,8 +16,11 @@ export const Route = createFileRoute("/_app/appointments/")({
 function Appointments() {
 	return (
 		<>
-			<section className="flex h-80 items-center justify-center bg-stone-950 p-6">
-				<h1 className="text-center font-semibold text-3xl text-white sm:text-4xl">
+			<section
+				className="relative flex h-120 items-center justify-center bg-center bg-cover p-6"
+				style={{ backgroundImage: `url(${bannerImage})` }}>
+				<div className="absolute inset-0 bg-black/50" />
+				<h1 className="relative z-10 text-center font-semibold text-3xl text-white sm:text-4xl">
 					Marcar Consulta
 				</h1>
 			</section>

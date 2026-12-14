@@ -19,6 +19,8 @@
 		"@tanstack/react-form": "^1.33.5",
 		"@tanstack/react-router": "latest",
 		"clsx": "^2.1.1",
+		"embla-carousel-autoplay": "^8.6.0",
+		"embla-carousel-react": "^8.6.0",
 		"leaflet": "^1.9.4",
 		"react": "^19.2.8",
 		"react-dom": "^19.2.8",

@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
+import bannerImage from "#/assets/banners/medical-staff.jpg";
 import { Button } from "#/components/button";
 import { medicalStaff } from "#/consts/medical-staff";
 import {
@@ -77,8 +78,11 @@ function MedicalStaff() {
 
 	return (
 		<>
-			<section className="flex h-80 items-center justify-center bg-stone-950 p-6">
-				<h1 className="text-center font-semibold text-3xl text-white sm:text-4xl">
+			<section
+				className="relative flex h-120 items-center justify-center bg-center bg-cover p-6"
+				style={{ backgroundImage: `url(${bannerImage})` }}>
+				<div className="absolute inset-0 bg-black/50" />
+				<h1 className="relative z-10 text-center font-semibold text-3xl text-white sm:text-4xl">
 					Corpo Clínico
 				</h1>
 			</section>

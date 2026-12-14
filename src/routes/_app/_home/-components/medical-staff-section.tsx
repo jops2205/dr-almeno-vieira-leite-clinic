@@ -16,7 +16,7 @@ export function MedicalStaffSection() {
 							Corpo Clínico
 						</h3>
 						<h2 className="font-semibold text-3xl sm:text-4xl">
-							Conheça a nossa equipa
+							A equipa que o acompanha
 						</h2>
 						<p className="max-w-xl text-sm text-stone-500 sm:text-base lg:text-lg">
 							Profissionais experientes e dedicados, unidos pelo conhecimento,

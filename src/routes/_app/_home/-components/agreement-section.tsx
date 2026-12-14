@@ -10,7 +10,7 @@ export function AgreementSection() {
 				<div className="flex flex-col justify-between gap-6 xl:flex-row xl:items-end">
 					<div className="space-y-3 text-balance">
 						<h3 className="font-semibold text-primary text-xs uppercase tracking-widest sm:text-sm">
-							Acesso simplificado
+							Sistemas complementares de saúde
 						</h3>
 						<h2 className="font-semibold text-3xl sm:text-4xl">
 							Acordos e convenções

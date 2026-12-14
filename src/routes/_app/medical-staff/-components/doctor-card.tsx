@@ -15,8 +15,8 @@ export function DoctorCard({ name, specialties, src, alt }: DoctorCardProps) {
 				{src && alt ? (
 					<img src={src} alt={alt} className="size-full" />
 				) : (
-					<div className="grid size-full place-items-center bg-primary/10">
-						<FaUserDoctor className="size-20 text-primary" />
+					<div className="grid size-full place-items-center bg-stone-200">
+						<FaUserDoctor className="size-20 text-stone-400" />
 					</div>
 				)}
 			</div>

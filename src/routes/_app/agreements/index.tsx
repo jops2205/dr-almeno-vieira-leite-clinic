@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import bannerImage from "#/assets/banners/agreements.jpg";
 import { agreements } from "#/consts/agreements";
 
 export const Route = createFileRoute("/_app/agreements/")({
@@ -15,8 +16,11 @@ export const Route = createFileRoute("/_app/agreements/")({
 function Agreements() {
 	return (
 		<>
-			<section className="flex h-80 items-center justify-center bg-stone-950 p-6">
-				<h1 className="text-center font-semibold text-3xl text-white sm:text-4xl">
+			<section
+				className="relative flex h-120 items-center justify-center bg-center bg-cover p-6"
+				style={{ backgroundImage: `url(${bannerImage})` }}>
+				<div className="absolute inset-0 bg-black/50" />
+				<h1 className="relative z-10 text-center font-semibold text-3xl text-white sm:text-4xl">
 					Acordos e Convenções
 				</h1>
 			</section>
@@ -36,8 +40,8 @@ function Agreements() {
 								seguros, subsistemas de saúde e outras entidades.
 							</p>
 							<p>
-								Algumas consultas e atos médicos poderão não estar abrangidos.
-								Em caso de dúvida, contacte-nos para mais informações.
+								Algumas consultas e atos médicos poderão não estar abrangidos,
+								em caso de dúvida contacte-nos.
 							</p>
 						</div>
 					</div>
